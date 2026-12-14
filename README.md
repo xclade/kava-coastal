@@ -1,6 +1,8 @@
-# Xclade Next.js Storefront Starter (`KOVA®`)
+# KOVA Coastal — Xclade Next.js Storefront Starter
 
 A free, open-source, production-grade **Next.js App Router** e-commerce storefront template built natively on the **Xclade Storefront GraphQL API** — with zero-setup **Demo Mode** out of the box.
+
+![KOVA Coastal Storefront Preview](docs/preview.webp)
 
 Fork it, run `pnpm dev`, and preview the complete 13-garment storefront immediately. When you are ready to connect your live Xclade store, add one environment variable (`XCLADE_STORE_URL`) and the entire storefront — catalog, pricing, variants, cart, promo codes, shipping, taxes, checkout, customer accounts, and product reviews — switches seamlessly to live GraphQL.
 
@@ -21,10 +23,14 @@ Fork it, run `pnpm dev`, and preview the complete 13-garment storefront immediat
 Requires **Node.js 20+** and **pnpm** (or npm/yarn).
 
 ```bash
-# 1. Install dependencies
+# 1. Clone the template
+git clone https://github.com/xclade/kava-coastal.git
+cd kava-coastal
+
+# 2. Install dependencies
 pnpm install
 
-# 2. Start the development server (runs immediately in Demo Mode)
+# 3. Start the development server (runs immediately in Demo Mode)
 pnpm dev
 ```
 

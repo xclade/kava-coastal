@@ -1,9 +1,24 @@
 {
-  "name": "xclade-nextjs-starter",
+  "name": "kava-coastal",
   "version": "1.0.0",
   "description": "Free, open-source, production-grade Next.js App Router storefront template powered natively by the Xclade Storefront GraphQL API (with zero-setup local demo mode).",
   "private": false,
   "license": "MIT",
+  "homepage": "https://github.com/xclade/kava-coastal#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xclade/kava-coastal.git"
+  },
+  "keywords": [
+    "xclade",
+    "nextjs",
+    "ecommerce",
+    "storefront",
+    "graphql",
+    "tailwindcss",
+    "headless-commerce",
+    "template"
+  ],
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
