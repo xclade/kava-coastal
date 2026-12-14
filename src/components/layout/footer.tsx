@@ -141,8 +141,16 @@ export function Footer() {
 
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-ink-muted">
             <span>
-              © {new Date().getFullYear()} {siteConfig.brand.name} · Powered by
-              Xclade GraphQL ({mode === "live" ? "Live Store" : "Demo Mode"})
+              © {new Date().getFullYear()} {siteConfig.brand.name} · Powered by{" "}
+              <a
+                href="https://xclade.com"
+                target="_blank"
+                rel="noopener"
+                className="font-medium text-ink-secondary underline decoration-hairline underline-offset-4 transition-colors hover:text-pine"
+              >
+                xclade.com
+              </a>{" "}
+              GraphQL ({mode === "live" ? "Live Store" : "Demo Mode"})
             </span>
             <Link href="/about" className="hover:text-ink">
               Accessibility

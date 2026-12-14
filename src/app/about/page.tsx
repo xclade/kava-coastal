@@ -213,12 +213,29 @@ export default function AboutPage() {
                 <span>OPEN-SOURCE XCLADE STARTER</span>
               </div>
               <h2 className="mt-3 font-display text-2xl font-bold text-ink">
-                Built to fork, rebrand, and deploy on Xclade GraphQL
+                Built to fork, rebrand, and deploy on{" "}
+                <a
+                  href="https://xclade.com"
+                  target="_blank"
+                  rel="noopener"
+                  className="text-pine underline decoration-pine/30 underline-offset-4 hover:decoration-pine"
+                >
+                  xclade.com
+                </a>
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-ink-secondary">
                 Edit <code className="rounded bg-white px-1.5 py-0.5 font-mono text-xs text-ink">src/config/site.ts</code> and{" "}
                 <code className="rounded bg-white px-1.5 py-0.5 font-mono text-xs text-ink">src/app/globals.css</code> to rebrand in minutes, then point{" "}
-                <code className="rounded bg-white px-1.5 py-0.5 font-mono text-xs text-ink">XCLADE_STORE_URL</code> at any Xclade store backend to go live.
+                <code className="rounded bg-white px-1.5 py-0.5 font-mono text-xs text-ink">XCLADE_STORE_URL</code> at your{" "}
+                <a
+                  href="https://docs.xclade.com/docs/starter-template"
+                  target="_blank"
+                  rel="noopener"
+                  className="font-semibold text-pine underline underline-offset-4"
+                >
+                  xclade Storefront GraphQL
+                </a>{" "}
+                gateway to go live.
               </p>
             </div>
             <Link

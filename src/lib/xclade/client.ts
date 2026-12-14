@@ -58,6 +58,7 @@ export async function xcladeGraphQL<T = Record<string, unknown>>(
   const headers: Record<string, string> = {
     Accept: "application/json",
     "Content-Type": "application/json",
+    "X-Xclade-Request": "true",
   };
 
   const publishableKey = (process.env.XCLADE_PUBLISHABLE_KEY || "").trim();

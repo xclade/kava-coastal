@@ -1,10 +1,12 @@
-# KOVA Coastal — Xclade Next.js Storefront Starter
+# KOVA Coastal — Next.js Storefront Starter for [xclade.com](https://xclade.com)
 
-A free, open-source, production-grade **Next.js App Router** e-commerce storefront template built natively on the **Xclade Storefront GraphQL API** — with zero-setup **Demo Mode** out of the box.
+A free, open-source, production-grade **Next.js App Router** e-commerce storefront template built natively on the **[xclade.com](https://xclade.com) Storefront GraphQL API** ([docs.xclade.com](https://docs.xclade.com)) — with zero-setup **Demo Mode** out of the box.
+
+> **Powered by [xclade.com](https://xclade.com)** · [Developer Docs](https://docs.xclade.com) · [Headless Starter Guide](https://docs.xclade.com/docs/starter-template) · [Storefront GraphQL Reference](https://docs.xclade.com/docs/graphql) · [Free Sandbox Store](https://cloud.xclade.com)
 
 ![KOVA Coastal Storefront Preview](docs/preview.webp)
 
-Fork it, run `pnpm dev`, and preview the complete 13-garment storefront immediately. When you are ready to connect your live Xclade store, add one environment variable (`XCLADE_STORE_URL`) and the entire storefront — catalog, pricing, variants, cart, promo codes, shipping, taxes, checkout, customer accounts, and product reviews — switches seamlessly to live GraphQL.
+Fork it, run `pnpm dev`, and preview the complete 13-garment storefront immediately. When you are ready to connect your live [xclade.com](https://xclade.com) store, add one environment variable (`XCLADE_STORE_URL`) and the entire storefront — catalog, pricing, variants, cart, promo codes, shipping, taxes, checkout, customer accounts, and product reviews — switches seamlessly to live GraphQL.
 
 ---
 
@@ -55,14 +57,19 @@ pnpm start
 cp .env.example .env.local
 ```
 
-2. Set your Xclade store URL (root domain — **no** `/graphql` or `/api/v1` suffix):
+2. Set your [xclade.com](https://xclade.com) store's unified GraphQL gateway URL (or verified custom storefront domain — **no** `/graphql` or `/api/v1` suffix):
 
 ```env
-XCLADE_STORE_URL=https://your-store.myxclade.com
+XCLADE_STORE_URL=https://api.xclade.com/stores/{shortId}
+# Or use your custom domain connected in cloud.xclade.com:
+# XCLADE_STORE_URL=https://shop.yourbrand.com
+
 XCLADE_PUBLISHABLE_KEY=          # Optional — only needed for multi-channel scoping
 XCLADE_LOCALE=en-US              # Optional — e.g. ar-SA for localized catalog copy
 NEXT_PUBLIC_SITE_URL=http://localhost:3000
 ```
+
+See [`docs/xclade-graphql.md`](docs/xclade-graphql.md) and the official [xclade Headless Starter Guide](https://docs.xclade.com/docs/starter-template) for full endpoint & header documentation.
 
 3. Restart `pnpm dev` (or redeploy).
 
@@ -182,12 +189,25 @@ Browser (React Client Components)
 
 ```bash
 pnpm install --frozen-lockfile
-XCLADE_STORE_URL=https://your-store.myxclade.com pnpm build
-XCLADE_STORE_URL=https://your-store.myxclade.com pnpm start -p 3000
+XCLADE_STORE_URL=https://api.xclade.com/stores/{shortId} pnpm build
+XCLADE_STORE_URL=https://api.xclade.com/stores/{shortId} pnpm start -p 3000
 ```
+
+---
+
+## Official xclade.com Resources & Documentation
+
+- **[xclade.com](https://xclade.com)** — Dedicated-tenant commerce cloud for B2C retail and B2B wholesale (0% platform transaction fees)
+- **[docs.xclade.com](https://docs.xclade.com)** — Official developer documentation, architecture, and Remote MCP guides
+- **[Headless Starter Guide](https://docs.xclade.com/docs/starter-template)** — Step-by-step setup for custom Next.js storefronts
+- **[Storefront & B2B GraphQL Reference](https://docs.xclade.com/docs/graphql)** — 53 queries & 45 mutations across 22 commerce domains
+- **[@xclade/sdk Reference](https://docs.xclade.com/docs/sdk)** — Zero-dependency pure GraphQL TypeScript SDK v2.1
+- **[xclade Cloud Console](https://cloud.xclade.com)** — Provision a free Developer sandbox store (`$0` forever)
+- **[xclade Templates Gallery](https://xclade.com/templates)** — Explore hosted Storefront Studio templates
+- **[Local GraphQL Quick Reference](docs/xclade-graphql.md)** — Endpoints, headers, major-unit pricing, and `curl` test
 
 ---
 
 ## License
 
-Released under the [MIT License](LICENSE). Free to download, customize, and use for personal or commercial Xclade storefronts.
+Released under the [MIT License](LICENSE). Free to download, customize, and use for personal or commercial storefronts built on [xclade.com](https://xclade.com).

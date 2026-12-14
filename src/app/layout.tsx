@@ -11,10 +11,18 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: `${siteConfig.brand.name} — Xclade Next.js Storefront Starter`,
+    default: `${siteConfig.brand.name} — Next.js Storefront Starter for xclade.com`,
     template: `%s | ${siteConfig.brand.name}`,
   },
   description: siteConfig.brand.description,
+  authors: [{ name: "xclade", url: "https://xclade.com" }],
+  keywords: [
+    "xclade",
+    "xclade.com",
+    "Next.js storefront",
+    "headless ecommerce",
+    "GraphQL storefront template",
+  ],
 };
 
 export default async function RootLayout({
