@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Self-hosted variable typography via @fontsource-variable (zero build-time network fetch) */
+  --font-display: "Bricolage Grotesque Variable", "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  /* ==========================================================================
+     Design Tokens — Edit these colors to rebrand the entire storefront in 60s
+     ========================================================================== */
+  --color-pine: #0f2d2b;
+  --color-pine-hover: #173f3c;
+  --color-pine-border: #204542;
+  --color-sand-gold: #f3d999;
+  --color-sand-gold-dark: #e6c675;
+
+  --color-canvas: #ffffff;
+  --color-surface: #f6f5f2;
+  --color-surface-hover: #eeece7;
+  --color-stone: #ece7df;
+  --color-cedar: #4b251f;
+  --color-sage: #dde4de;
+
+  --color-ink: #121413;
+  --color-ink-secondary: #545957;
+  --color-ink-muted: #7b807e;
+  --color-hairline: #e7e5e0;
+
+  --color-sale: #b93822;
+  --color-success: #167954;
+  --color-badge-new: #246d57;
+
+  /* Calm motion curve (150–220ms UI micro-interactions only) */
+  --ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root {
+  color-scheme: light;
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.container-store {
+  width: 100%;
+  max-width: 1480px;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+@media (min-width: 640px) {
+  .container-store {
+    padding-inline: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-store {
+    padding-inline: 2.5rem;
+  }
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes kovaFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes kovaSlideInRight {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes kovaSlideInLeft {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes kovaPopIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-fade-in {
+  animation: kovaFadeIn 180ms var(--ease-calm) both;
+}
+
+.animate-slide-right {
+  animation: kovaSlideInRight 220ms var(--ease-calm) both;
+}
+
+.animate-slide-left {
+  animation: kovaSlideInLeft 220ms var(--ease-calm) both;
+}
+
+.animate-pop-in {
+  animation: kovaPopIn 180ms var(--ease-calm) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
